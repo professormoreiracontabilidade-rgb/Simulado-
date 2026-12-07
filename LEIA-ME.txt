@@ -1,0 +1,4 @@
+SUPER SIMULADO CFC 4.0 — versão para conferência
+
+Extraia o ZIP. Envie index.html, banco_questoes.json e a pasta imagens ao mesmo diretório do GitHub Pages. Teste em um repositório separado antes de substituir a versão atual.
+350 registros; questões anuladas excluídas dos sorteios. Classificação e imagens ainda não revisadas individualmente. Código de acesso local herdado da versão anterior; não constitui proteção segura. Resultados locais. Sem resoluções comentadas.
